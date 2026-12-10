@@ -294,7 +294,7 @@ const Signup = ({
 
           <SubmitButton
             type="submit"
-            $color={submitButtonColor}
+            color={submitButtonColor}
             ref={buttonRef}
             fullWidth
             data-testid="Button_DonateWidget"
