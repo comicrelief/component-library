@@ -5,6 +5,7 @@ import Text from '../../Atoms/Text/Text';
 import spacing from '../../../theme/shared/spacing';
 import zIndex from '../../../theme/shared/zIndex';
 import defaultBoxShadow from '../../../theme/shared/boxShadows';
+import Button from '../../Atoms/Button/Button';
 
 import {
   Container,
@@ -174,32 +175,12 @@ const MoneybuyCopy = styled.p`
   }
 `;
 
-const Button = styled.button`
-  width: 100%;
-  margin-top: ${spacing('l')};
-  color: ${({ theme }) => theme.color('white')};
-  font-size: ${({ theme }) => theme.fontSize('s')};
-  font-weight: bold;
-  height: auto;
-  min-height: 3rem;
-  cursor: pointer;
-  padding: 0.6rem 1rem;
-
-  background: ${({ theme, $color }) => theme.color($color)};
-  text-decoration: none;
-  border-radius: 0.5rem;
-  border: none;
-  appearance: none;
-  :active,
-  :focus,
-  :hover {
-    outline: none;
-    background-color: ${({ theme }) => theme.color('red_dark')};
-  }
+const SubmitButton = styled(Button)`
+  margin-top: 2rem;
 `;
 
 export {
-  Button,
+  SubmitButton,
   MoneybuyCopy,
   Container,
   InnerContainer,

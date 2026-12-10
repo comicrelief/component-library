@@ -10,7 +10,7 @@ import {
   amountFormatter
 } from '../../../../utils/Membership';
 import {
-  Button,
+  SubmitButton,
   MoneybuyCopy,
   Error,
   FormFieldset,
@@ -292,15 +292,16 @@ const Signup = ({
           </Error>
           )}
 
-          <Button
+          <SubmitButton
             type="submit"
             $color={submitButtonColor}
             ref={buttonRef}
+            fullWidth
             // Used by analytics:
             className="Button_DonateWidget"
           >
             {renderButtonText()}
-          </Button>
+          </SubmitButton>
 
         </OuterFieldset>
       </Form>

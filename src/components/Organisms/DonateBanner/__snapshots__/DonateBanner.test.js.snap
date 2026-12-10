@@ -1,6 +1,49 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`Monthly donation renders correctly 1`] = `
+.c26 {
+  --padding-top-and-bottom: 0.6rem;
+  display: inline-flex;
+  position: relative;
+  text-decoration: none;
+  transition: all 0.2s;
+  height: auto;
+  min-height: 3rem;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+  padding: var(--padding-top-and-bottom) 1rem;
+  border-radius: 0.5rem;
+  background-color: #E52630;
+  color: #FFFFFF;
+  font-family: 'Montserrat',Helvetica,Arial,sans-serif;
+  font-weight: 700;
+  text-transform: inherit;
+  letter-spacing: 0;
+  font-size: 1rem;
+  line-height: 1.25rem;
+}
+
+.c26 >a {
+  text-decoration: none;
+}
+
+.c26:hover,
+.c26:focus,
+.c26:focus-within,
+.c26:focus-visible {
+  background-color: #890B11;
+  color: #FFFFFF;
+  outline-offset: 3px;
+}
+
+.c26:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
 .c7 {
   font-family: 'Montserrat',Helvetica,Arial,sans-serif;
   font-weight: 400;
@@ -265,28 +308,8 @@ exports[`Monthly donation renders correctly 1`] = `
   margin-bottom: 0;
 }
 
-.c26 {
-  width: 100%;
+.c27 {
   margin-top: 2rem;
-  color: #FFFFFF;
-  font-size: 1rem;
-  font-weight: bold;
-  height: auto;
-  min-height: 3rem;
-  cursor: pointer;
-  padding: 0.6rem 1rem;
-  background: #E52630;
-  text-decoration: none;
-  border-radius: 0.5rem;
-  border: none;
-  appearance: none;
-}
-
-.c26 :active,
-.c26 :focus,
-.c26 :hover {
-  outline: none;
-  background-color: #890B11;
 }
 
 .c14 {
@@ -390,6 +413,32 @@ exports[`Monthly donation renders correctly 1`] = `
 .c12:focus {
   border: none;
   box-shadow: inset 0 0 0 4px #E52630;
+}
+
+@media (min-width: 740px) {
+  .c26 {
+    font-size: 1rem;
+    line-height: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c26 {
+    font-size: 1.125rem;
+    line-height: 1.375rem;
+  }
+}
+
+@media (min-width: 740px) {
+  .c26 {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c26 {
+    width: 100%;
+  }
 }
 
 @media (min-width: 740px) {
@@ -681,7 +730,8 @@ exports[`Monthly donation renders correctly 1`] = `
               </strong>
             </p>
             <button
-              className="c26 Button_DonateWidget"
+              className="c26 c27 Button_DonateWidget"
+              data-testid="Button"
               type="submit"
             >
               Donate £10 monthly
@@ -695,6 +745,49 @@ exports[`Monthly donation renders correctly 1`] = `
 `;
 
 exports[`Single donation renders correctly 1`] = `
+.c25 {
+  --padding-top-and-bottom: 0.6rem;
+  display: inline-flex;
+  position: relative;
+  text-decoration: none;
+  transition: all 0.2s;
+  height: auto;
+  min-height: 3rem;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+  padding: var(--padding-top-and-bottom) 1rem;
+  border-radius: 0.5rem;
+  background-color: #E52630;
+  color: #FFFFFF;
+  font-family: 'Montserrat',Helvetica,Arial,sans-serif;
+  font-weight: 700;
+  text-transform: inherit;
+  letter-spacing: 0;
+  font-size: 1rem;
+  line-height: 1.25rem;
+}
+
+.c25 >a {
+  text-decoration: none;
+}
+
+.c25:hover,
+.c25:focus,
+.c25:focus-within,
+.c25:focus-visible {
+  background-color: #890B11;
+  color: #FFFFFF;
+  outline-offset: 3px;
+}
+
+.c25:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
 .c7 {
   font-family: 'Montserrat',Helvetica,Arial,sans-serif;
   font-weight: 400;
@@ -1050,28 +1143,34 @@ exports[`Single donation renders correctly 1`] = `
   margin-bottom: 0;
 }
 
-.c25 {
-  width: 100%;
+.c26 {
   margin-top: 2rem;
-  color: #FFFFFF;
-  font-size: 1rem;
-  font-weight: bold;
-  height: auto;
-  min-height: 3rem;
-  cursor: pointer;
-  padding: 0.6rem 1rem;
-  background: #E52630;
-  text-decoration: none;
-  border-radius: 0.5rem;
-  border: none;
-  appearance: none;
 }
 
-.c25 :active,
-.c25 :focus,
-.c25 :hover {
-  outline: none;
-  background-color: #890B11;
+@media (min-width: 740px) {
+  .c25 {
+    font-size: 1rem;
+    line-height: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c25 {
+    font-size: 1.125rem;
+    line-height: 1.375rem;
+  }
+}
+
+@media (min-width: 740px) {
+  .c25 {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c25 {
+    width: 100%;
+  }
 }
 
 @media (min-width: 740px) {
@@ -1427,7 +1526,8 @@ exports[`Single donation renders correctly 1`] = `
               a support worker to visit 10 isolated young mums with postnatal depression in the UK.
             </p>
             <button
-              className="c25 Button_DonateWidget"
+              className="c25 c26 Button_DonateWidget"
+              data-testid="Button"
               type="submit"
             >
               Donate £20 now
@@ -1441,6 +1541,49 @@ exports[`Single donation renders correctly 1`] = `
 `;
 
 exports[`Single donation with no Money Buys renders correctly 1`] = `
+.c20 {
+  --padding-top-and-bottom: 0.6rem;
+  display: inline-flex;
+  position: relative;
+  text-decoration: none;
+  transition: all 0.2s;
+  height: auto;
+  min-height: 3rem;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+  padding: var(--padding-top-and-bottom) 1rem;
+  border-radius: 0.5rem;
+  background-color: #E52630;
+  color: #FFFFFF;
+  font-family: 'Montserrat',Helvetica,Arial,sans-serif;
+  font-weight: 700;
+  text-transform: inherit;
+  letter-spacing: 0;
+  font-size: 1rem;
+  line-height: 1.25rem;
+}
+
+.c20 >a {
+  text-decoration: none;
+}
+
+.c20:hover,
+.c20:focus,
+.c20:focus-within,
+.c20:focus-visible {
+  background-color: #890B11;
+  color: #FFFFFF;
+  outline-offset: 3px;
+}
+
+.c20:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
 .c7 {
   font-family: 'Montserrat',Helvetica,Arial,sans-serif;
   font-weight: 400;
@@ -1699,28 +1842,34 @@ exports[`Single donation with no Money Buys renders correctly 1`] = `
   border: 1px solid #969598;
 }
 
-.c20 {
-  width: 100%;
+.c21 {
   margin-top: 2rem;
-  color: #FFFFFF;
-  font-size: 1rem;
-  font-weight: bold;
-  height: auto;
-  min-height: 3rem;
-  cursor: pointer;
-  padding: 0.6rem 1rem;
-  background: #E52630;
-  text-decoration: none;
-  border-radius: 0.5rem;
-  border: none;
-  appearance: none;
 }
 
-.c20 :active,
-.c20 :focus,
-.c20 :hover {
-  outline: none;
-  background-color: #890B11;
+@media (min-width: 740px) {
+  .c20 {
+    font-size: 1rem;
+    line-height: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c20 {
+    font-size: 1.125rem;
+    line-height: 1.375rem;
+  }
+}
+
+@media (min-width: 740px) {
+  .c20 {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c20 {
+    width: 100%;
+  }
 }
 
 @media (min-width: 740px) {
@@ -1926,7 +2075,8 @@ exports[`Single donation with no Money Buys renders correctly 1`] = `
               </label>
             </div>
             <button
-              className="c20 Button_DonateWidget"
+              className="c20 c21 Button_DonateWidget"
+              data-testid="Button"
               type="submit"
             >
               Donate £10 monthly
@@ -1940,6 +2090,49 @@ exports[`Single donation with no Money Buys renders correctly 1`] = `
 `;
 
 exports[`Text-only donate widget renders correctly 1`] = `
+.c27 {
+  --padding-top-and-bottom: 0.6rem;
+  display: inline-flex;
+  position: relative;
+  text-decoration: none;
+  transition: all 0.2s;
+  height: auto;
+  min-height: 3rem;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+  padding: var(--padding-top-and-bottom) 1rem;
+  border-radius: 0.5rem;
+  background-color: #E52630;
+  color: #FFFFFF;
+  font-family: 'Montserrat',Helvetica,Arial,sans-serif;
+  font-weight: 700;
+  text-transform: inherit;
+  letter-spacing: 0;
+  font-size: 1rem;
+  line-height: 1.25rem;
+}
+
+.c27 >a {
+  text-decoration: none;
+}
+
+.c27:hover,
+.c27:focus,
+.c27:focus-within,
+.c27:focus-visible {
+  background-color: #890B11;
+  color: #FFFFFF;
+  outline-offset: 3px;
+}
+
+.c27:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
 .c7 {
   font-family: 'Anton',Impact,sans-serif;
   font-weight: 400;
@@ -2212,28 +2405,8 @@ exports[`Text-only donate widget renders correctly 1`] = `
   border: 1px solid #969598;
 }
 
-.c27 {
-  width: 100%;
+.c28 {
   margin-top: 2rem;
-  color: #FFFFFF;
-  font-size: 1rem;
-  font-weight: bold;
-  height: auto;
-  min-height: 3rem;
-  cursor: pointer;
-  padding: 0.6rem 1rem;
-  background: #E52630;
-  text-decoration: none;
-  border-radius: 0.5rem;
-  border: none;
-  appearance: none;
-}
-
-.c27 :active,
-.c27 :focus,
-.c27 :hover {
-  outline: none;
-  background-color: #890B11;
 }
 
 .c16 {
@@ -2393,6 +2566,32 @@ exports[`Text-only donate widget renders correctly 1`] = `
 .c13:focus {
   border: none;
   box-shadow: inset 0 0 0 4px #E52630;
+}
+
+@media (min-width: 740px) {
+  .c27 {
+    font-size: 1rem;
+    line-height: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c27 {
+    font-size: 1.125rem;
+    line-height: 1.375rem;
+  }
+}
+
+@media (min-width: 740px) {
+  .c27 {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c27 {
+    width: 100%;
+  }
 }
 
 @media (min-width: 740px) {
@@ -2697,7 +2896,8 @@ exports[`Text-only donate widget renders correctly 1`] = `
               </label>
             </div>
             <button
-              className="c27 Button_DonateWidget"
+              className="c27 c28 Button_DonateWidget"
+              data-testid="Button"
               type="submit"
             >
               Donate £50 now
