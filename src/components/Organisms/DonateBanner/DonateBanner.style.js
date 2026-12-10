@@ -176,7 +176,7 @@ const MoneybuyCopy = styled.p`
 `;
 
 const SubmitButton = styled(Button)`
-  margin-top: 2rem;
+  margin-top: 1.5rem;
 `;
 
 export {
