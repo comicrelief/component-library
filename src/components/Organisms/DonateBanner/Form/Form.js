@@ -297,6 +297,7 @@ const Signup = ({
             $color={submitButtonColor}
             ref={buttonRef}
             fullWidth
+            data-testid="Button_DonateWidget"
             // Used by analytics:
             className="Button_DonateWidget"
           >

@@ -731,7 +731,7 @@ exports[`Monthly donation renders correctly 1`] = `
             </p>
             <button
               className="c26 c27 Button_DonateWidget"
-              data-testid="Button"
+              data-testid="Button_DonateWidget"
               type="submit"
             >
               Donate £10 monthly
@@ -1527,7 +1527,7 @@ exports[`Single donation renders correctly 1`] = `
             </p>
             <button
               className="c25 c26 Button_DonateWidget"
-              data-testid="Button"
+              data-testid="Button_DonateWidget"
               type="submit"
             >
               Donate £20 now
@@ -2076,7 +2076,7 @@ exports[`Single donation with no Money Buys renders correctly 1`] = `
             </div>
             <button
               className="c20 c21 Button_DonateWidget"
-              data-testid="Button"
+              data-testid="Button_DonateWidget"
               type="submit"
             >
               Donate £10 monthly
@@ -2897,7 +2897,7 @@ exports[`Text-only donate widget renders correctly 1`] = `
             </div>
             <button
               className="c27 c28 Button_DonateWidget"
-              data-testid="Button"
+              data-testid="Button_DonateWidget"
               type="submit"
             >
               Donate £50 now
