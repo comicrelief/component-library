@@ -11,7 +11,7 @@ test.describe('share button component', () => {
 
     await expect(page.locator('[data-testid="ShareButton-example-1"] a[title="Share on Facebook"] img').first()).toBeVisible();
 
-    const facebookShareButton  = page.locator('[data-testid="ShareButton-example-1"] a[title="Share on Facebook"]').first();
+    const facebookShareButton = page.locator('[data-testid="ShareButton-example-1"] a[title="Share on Facebook"]').first();
 
     // Get the 'title' attribute
     const placeholderAttribute = await facebookShareButton.getAttribute('title');
@@ -19,13 +19,13 @@ test.describe('share button component', () => {
     // Verify the 'title' attribute
     expect(placeholderAttribute).toBe('Share on Facebook');
 
-    const twitterShareButton  = page.locator('[data-testid="ShareButton-example-1"] a[title="Share on Twitter"]').first();
+    const linkedInShareButton = page.locator('[data-testid="ShareButton-example-1"] a[title="Share on LinkedIn"]').first();
 
     // Get the 'title' attribute
-    const twiiterPlaceholderAttribute = await twitterShareButton.getAttribute('title');
+    const linkedInPlaceholderAttribute = await linkedInShareButton.getAttribute('title');
 
     // Verify the 'title' attribute
-    expect(twiiterPlaceholderAttribute).toBe('Share on Twitter');
+    expect(linkedInPlaceholderAttribute).toBe('Share on LinkedIn');
 
     await page.close();
   });

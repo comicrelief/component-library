@@ -1,11 +1,11 @@
 /* To move */
-import Facebook from './fbShare.svg';
-import Twitter from './twitterShare.svg';
+import Facebook from './facebook-icon.png';
+import LinkedIn from './linkedin-icon.png';
 
 /* To move */
 const ShareIcons = {
   Facebook,
-  Twitter
+  LinkedIn
 };
 
 export default ShareIcons;

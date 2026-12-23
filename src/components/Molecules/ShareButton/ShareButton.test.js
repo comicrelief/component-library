@@ -89,13 +89,13 @@ it('renders correctly', () => {
     >
       <a
         className="c4"
-        data-test="icon-share-button-twitter"
+        data-test="icon-share-button-linked-in"
         href="#"
         onClick={[Function]}
         rel="noopener noreferrer"
         role="button"
         target="__blank"
-        title="Share on Twitter"
+        title="Share on LinkedIn"
       >
         <img
           alt="comicrelief"
