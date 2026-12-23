@@ -25,7 +25,7 @@ const handleShare = (e, typeOfShare, urlToShare) => {
   popUpHelper(shareUrl, 550, 420);
 };
 
-/* Share Button component to handle FB and Twitter sharing */
+/* Share Button component to handle Facebook and LinkedIn sharing */
 const ShareButton = ({
   campaign = 'comicrelief', copy = 'Share with:', urlToShare = null, ...restProps
 }) => {

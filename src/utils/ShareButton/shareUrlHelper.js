@@ -5,8 +5,8 @@ const shareUrlHelper = (urlToShare, typeOfShare) => {
 
   // Construct all share urls
   const shareURLs = {
-    Twitter: `http://www.twitter.com/intent/tweet?url=${urlToShareEncoded}`,
-    Facebook: `https://www.facebook.com/sharer/sharer.php?u=${urlToShareEncoded}`
+    Facebook: `https://www.facebook.com/sharer/sharer.php?u=${urlToShareEncoded}`,
+    LinkedIn: `https://www.linkedin.com/sharing/share-offsite/?url=${urlToShareEncoded}`
   };
 
   return shareURLs[typeOfShare];
